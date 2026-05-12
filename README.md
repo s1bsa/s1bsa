@@ -10,8 +10,8 @@ I've got some pinned projects that I have worked on recently that showcase what 
 
 Fun facts 
 <ul>
-    I own a dog (if you couldn't tell from the profile pic)
-    My favorite color is pink 
-    I can sleep practically anywhere 
-    Hobbies: rollerblading, gaming, piano, gym
+    <li>I own a dog (if you couldn't tell from the profile pic)</li>
+    <li>My favorite color is pink </li>
+    <li>I can sleep practically anywhere</li>
+    <li>Hobbies: rollerblading, gaming, piano, gym</li>
 </ul>
