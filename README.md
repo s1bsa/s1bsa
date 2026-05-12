@@ -9,6 +9,7 @@ My main tools of creation are python, java, and C++ regarding languages and for 
 I've got some pinned projects that I have worked on recently that showcase what I have been up to, though they all are mostly tests and not finalized products 
 
 My personal favorite project, though it is a bit of a mess - is the museum tourguide (look to add link to this one). 
+
 Fun facts 
 <ul>
     <li>I own a dog (if you couldn't tell from the profile pic)</li>
